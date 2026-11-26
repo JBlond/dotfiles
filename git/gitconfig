@@ -13,6 +13,7 @@
 	path = ~/dotfiles/git/remote.ini
 	path = ~/dotfiles/git/user.ini
 	path = ~/dotfiles/git/safe.ini
+	path = ~/dotfiles/git/rerere.ini
 
 [user]
 	useConfigOnly = true

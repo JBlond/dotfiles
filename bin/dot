@@ -15,6 +15,7 @@ switch $argv[1]
         git stash
         make update
         git stash pop
+        exit 0
     case fonts
         cd ~/dotfiles/
         make fonts

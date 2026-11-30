@@ -10,3 +10,4 @@ BackgroundColour=0,0,0
 Font=LucidaConsole Nerd Font Mono
 Term=xterm-256color
 Emojis=google
+ThemeDark=xterm
